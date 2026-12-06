@@ -1,7 +1,7 @@
 # Betriebssysteme WS 2026/27 · Übungsblatt 1
 
 Lösungen zum Übungsblatt 1, *Nebenläufigkeit mit POSIX Threads*
-(Aufgabenstellung: [OS-2026W-Uebungsblatt-1.pdf](OS-2026W-Uebungsblatt-1.pdf)).
+(Aufgabenstellung: [OS-2026W-Uebungsblatt-1.pdf](../OS-2026W-Uebungsblatt-1.pdf)).
 
 Alle Programme sind in C++20 geschrieben und verwenden zur Nebenläufigkeit ausschließlich POSIX Threads.
 (`pthread_create`, `pthread_join`, `pthread_mutex_*`, `pthread_cond_*`)
